@@ -1,4 +1,4 @@
-const apiKey = "AIzaSyBuUgQ2r7eaafl2uz075axd4fh1BQKdnJQ";
+const apiKey = "removed for security purposes";
 
 const useProxy = true;
 const proxy = "https://cors-anywhere.herokuapp.com";
@@ -119,3 +119,4 @@ function showSaved() {
       `;
 container.appendChild(card);
     });}
+
